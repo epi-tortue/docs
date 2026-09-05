@@ -1,0 +1,120 @@
+site_name: Epi'Tortue
+site_description: Bateau autonome motorisé pour le Microtransat Challenge
+site_author: Epi'Tortue 
+docs_dir: docs
+site_url: https://epitortue.github.io/docs/
+repo_url: https://github.com/epitortue/docs
+repo_name: epitortue/docs
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: fr
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/brightness-7
+        name: Passer en mode sombre
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/brightness-4
+        name: Passer en mode clair
+  favicon: assets/turtle.png
+  logo: assets/turtle.png
+  icon:
+    repo: fontawesome/brands/github
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+    - content.action.edit
+
+plugins:
+  - search:
+      lang: fr
+  - git-committers:
+      enabled: !ENV [CI, false]
+      repository: epitortue/docs
+      branch: main
+      token: !ENV ["GH_TOKEN"]
+
+
+markdown_extensions:
+  - admonition
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - tables
+  - toc:
+      permalink: true
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
+nav:
+  - Accueil: index.md
+  - Résumé du projet:
+    - Vue d'ensemble: resume/index.md
+    - Le défi Microtransat: resume/defi.md
+    - Objectif & priorités: resume/objectif.md
+    - État d'avancement: resume/avancement.md
+    - Architecture retenue: resume/architecture.md
+  - Problématiques (P1-P28):
+    - Vue d'ensemble: problematiques/index.md
+    - "A - Structure & coque": problematiques/structure.md
+    - "B - Propulsion & transmission": problematiques/propulsion.md
+    - "C - Direction & gouverne": problematiques/direction.md
+    - "D - Énergie": problematiques/energie.md
+    - "E - Électronique & CEM": problematiques/electronique.md
+    - "F - Logiciel & autonomie": problematiques/logiciel.md
+    - "G - Communication": problematiques/communication.md
+    - "H - Sécurité & visibilité": problematiques/securite.md
+    - "I - Menaces externes": problematiques/menaces.md
+    - "J - Survie & fin de mission": problematiques/survie.md
+  - Solutions (S1-S20):
+    - Vue d'ensemble: solutions/index.md
+    - "S1 - Coque à ailes inondables": solutions/s1-coque.md
+    - "S2 - Couplage magnétique": solutions/s2-couplage.md
+    - "S3 - Motorisation brushless": solutions/s3-moteur.md
+    - "S4 - Protection hélice": solutions/s4-helice.md
+    - "S5 - Barre robuste & redondante": solutions/s5-barre.md
+    - "S6 - Double circuit énergie": solutions/s6-energie.md
+    - "S7 - Bilan énergétique": solutions/s7-bilan-energie.md
+    - "S8 - Gestion d'énergie hiérarchisée": solutions/s8-gestion-energie.md
+    - "S9 - Étanchéité & CEM": solutions/s9-etancheite.md
+    - "S10 - Architecture logicielle": solutions/s10-logiciel.md
+    - "S11 - Watchdog matériel": solutions/s11-watchdog.md
+    - "S12 - Navigation ArduPilot": solutions/s12-navigation.md
+    - "S13 - Validation SITL & soak test": solutions/s13-validation.md
+    - "S14 - Liaison satellite": solutions/s14-satellite.md
+    - "S15 - AIS & visibilité": solutions/s15-ais.md
+    - "S16 - Anti-filets": solutions/s16-filets.md
+    - "S17 - Anti-fouling": solutions/s17-fouling.md
+    - "S18 - Balise de survie": solutions/s18-balise.md
+    - "S19 - Stratégie de route": solutions/s19-route.md
+    - "S20 - Démarche progressive": solutions/s20-demarche.md
+  - Synthèse:
+    - Matrice problèmes ↔ solutions: synthese/matrice.md
+    - Composants & budget: composants.md
+    - Priorisation des efforts: synthese/priorisation.md
+    - Jalons go/no-go: synthese/jalons.md
+    - Décisions à trancher: synthese/decisions.md
+    - Annexe - Simulation solaire: synthese/simulation-solaire.md
+    - Sources & références: synthese/sources.md

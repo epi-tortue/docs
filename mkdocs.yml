@@ -2,9 +2,9 @@ site_name: Epi'Tortue
 site_description: Bateau autonome motorisé pour le Microtransat Challenge
 site_author: Epi'Tortue 
 docs_dir: docs
-site_url: https://epitortue.github.io/docs/
-repo_url: https://github.com/epitortue/docs
-repo_name: epitortue/docs
+site_url: https://epi-tortue.github.io/docs/
+repo_url: https://github.com/epi-tortue/docs
+repo_name: epi-tortue/docs
 edit_uri: edit/main/docs/
 
 theme:
@@ -43,10 +43,9 @@ plugins:
       lang: fr
   - git-committers:
       enabled: !ENV [CI, false]
-      repository: epitortue/docs
+      repository: epi-tortue/docs
       branch: main
       token: !ENV ["GH_TOKEN"]
-
 
 markdown_extensions:
   - admonition

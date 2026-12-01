@@ -4,7 +4,12 @@ Le cahier des charges interne a déjà tranché plusieurs grands choix. Cette pa
 
 ## Carène
 
-- Mono-coque **auto-redressante sans quille lestée** - principe [aXatlantic](https://axatlantic.de) : **ailes creuses inondables** + pont interne de flottabilité sous les panneaux
+!!! warning "Carène en cours de choix"
+    L'absence de quille lestée profonde est acquise, la forme ne l'est pas. Le choix se fera sur [maquette 1:3 modulaire (J1b)](../synthese/jalons.md).
+
+- Mono-coque **auto-redressante sans quille lestée**, avec deux candidates :
+    - **S1** - principe [aXatlantic](https://axatlantic.de) : **ailes creuses inondables** + pont interne de flottabilité sous les panneaux. Point faible : trous bouchés = défaillance silencieuse
+    - **S1b** - **tortue à crête** : crête étroite en mousse pleine et plateaux solaires minces, sans ouverture dont dépende le redressement. Point faible : calcul 2D seulement, jamais navigué
 - Toutes les masses lourdes plaquées au fond de coque ; lest **interne** uniquement, rien ne dépasse
 - Matériau : **mousse + fibre de verre/époxy**
 - L'impression 3D est réservée aux moules, pièces et fittings - **jamais à la coque porteuse**
@@ -12,7 +17,7 @@ Le cahier des charges interne a déjà tranché plusieurs grands choix. Cette pa
 !!! success "Décision structurante"
     Supprimer la quille supprime l'appendice qui accroche les filets ([P24](../problematiques/menaces.md)) **et** élargit le pont solaire de ~0,55 à ~1,15 m² - les deux problèmes qui font perdre les bateaux motorisés.
 
-→ [S1 - Coque à ailes inondables](../solutions/s1-coque.md)
+→ [S1 - Coque à ailes inondables](../solutions/s1-coque.md) · [S1b - Tortue à crête (candidate)](../solutions/s1b-crete.md) · [Décision](../synthese/decisions.md#carene-s1-ailes-inondables-s1-durcie-c3c4-ou-s1b-tortue-a-crete)
 
 ## Propulsion
 
@@ -39,6 +44,7 @@ Socle de type **SeaCharger** :
 
 - Actionneur robuste dimensionné « millions de cycles »
 - **Redondance** : 2e gouvernail et/ou poussée différentielle
+- **Option ouverte** : deux propulseurs en tuyère et direction différentielle, **sans safran** ([décision](../synthese/decisions.md#safran-ou-direction-differentielle))
 - Failsafe « gouvernail mort » → dérive contrôlée
 
 → [S5 - Barre robuste & redondante](../solutions/s5-barre.md)
@@ -77,10 +83,10 @@ Socle de type **SeaCharger** :
 
 | Paramètre | Valeur |
 |---|---|
-| LOA | < 2,4 m |
-| Taille | À trancher : ~1 m (prototype) vs ~1,5-2 m (traversée) |
+| LOA | ≤ 2,4 m, safrans, bout-dehors et antennes compris |
+| Taille | À trancher : ~1 m (prototype) vs ~1,5-2 m, jusqu'à ~2,35 m (traversée) |
 | Route | Ouest→Est (recommandé) |
 | Division | Autonome (objectif) vs non-habitée (à confirmer) |
 
 !!! info "Décisions encore à trancher"
-    Voir [Décisions à trancher](../synthese/decisions.md) pour les arbitrages non encore finalisés (taille, division, propulsion principale, acheter vs fabriquer).
+    Voir [Décisions à trancher](../synthese/decisions.md) pour les arbitrages non encore finalisés (carène, safran ou direction différentielle, taille, division, propulsion principale, acheter vs fabriquer).

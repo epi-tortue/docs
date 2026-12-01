@@ -11,7 +11,7 @@ Limiter la perte de performance dans le temps par :
 3. Un traitement **prioritaire du pourtour des trous de vidange des ailes** ([S1](s1-coque.md))
 
 !!! danger "Priorité n°1 : les trous des ailes"
-    Sur la carène retenue, le fouling ne coûte pas que de la vitesse : des trous obstrués **annulent l'auto-redressement**, silencieusement. Le pourtour de chaque trou doit être en **foul-release siliconé** (l'ablatif au cuivre se déplète et laisse le bord nu), les trous chanfreinés et surdimensionnés (Ø8 mm mini), et leur état surveillé par les capteurs de niveau d'aile.
+    Sur la carène [S1](s1-coque.md) (en concurrence avec [S1b](s1b-crete.md), sans trous), le fouling ne coûte pas que de la vitesse : des trous obstrués **annulent l'auto-redressement**, silencieusement. Le pourtour de chaque trou doit être en **foul-release siliconé** (l'ablatif au cuivre se déplète et laisse le bord nu), les trous chanfreinés et surdimensionnés (Ø8 mm mini), et leur état surveillé par les capteurs de niveau d'aile.
 
 ### Accepter la contrainte
 

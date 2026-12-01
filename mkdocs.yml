@@ -90,6 +90,7 @@ nav:
   - Solutions (S1-S20):
     - Vue d'ensemble: solutions/index.md
     - "S1 - Coque à ailes inondables": solutions/s1-coque.md
+    - "S1b - Carène tortue à crête (candidate)": solutions/s1b-crete.md
     - "S2 - Couplage magnétique": solutions/s2-couplage.md
     - "S3 - Motorisation brushless": solutions/s3-moteur.md
     - "S4 - Protection hélice": solutions/s4-helice.md

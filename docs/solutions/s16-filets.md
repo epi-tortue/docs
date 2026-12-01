@@ -25,7 +25,7 @@ Deux ennemis opposés appellent **deux réponses**.
 !!! info "Objectif assumé : « quasi sûr », pas 100 %"
 
 !!! success "Ce que S1 a déjà réglé"
-    Le passage à une carène **sans quille lestée** ([S1](s1-coque.md)) retire de l'eau l'appendice le plus accrocheur du bateau. S16 ne traite donc plus que le **safran** et le **pod** - un périmètre bien plus réduit qu'en v1.
+    Le passage à une carène **sans quille lestée** ([S1](s1-coque.md)) retire de l'eau l'appendice le plus accrocheur du bateau. La carène candidate [S1b](s1b-crete.md) conserve cet acquis. S16 ne traite donc plus que le **safran** et le **pod** - un périmètre bien plus réduit qu'en v1.
 
 ## Faisabilité
 

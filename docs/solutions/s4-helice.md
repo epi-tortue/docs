@@ -12,6 +12,16 @@ Trois lignes de défense complémentaires :
 
 **En R&D :** géométrie à rotor annulaire/sans moyeu (*rim-driven*), dont le centre ouvert laisse passer un filin - résistante au fouling mais ambitieuse à fabriquer (**réservée à une seconde unité/banc d'essai, pas sur le chemin critique**).
 
+### Option deux tuyères
+
+Si la [direction différentielle](s5-barre.md) est retenue, il y a **deux hélices à protéger** :
+
+- une **tuyère** et un **coupe-ligne par arbre**, sans partage entre les deux
+- **deux ailerons courts en V**, inclinés pour faire glisser cordages et sargasses vers l'arrière
+- une tuyère engagée se repère à une **dissymétrie de courant** entre les deux ESC
+
+**Risques :** deux points d'accroche au lieu d'un, et une tuyère qui sort de l'eau à la gîte (immersion à vérifier jusqu'à ~15-20°).
+
 ## Faisabilité
 
 - Tuyère et déflecteurs : faciles à imprimer/stratifier au fab-lab

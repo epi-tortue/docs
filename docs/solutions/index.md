@@ -10,6 +10,7 @@ Chaque fiche indique les problèmes traités, le principe, la faisabilité pour 
 | Solution | Titre | Problèmes traités | Coût estimatif |
 |---|---|---|---|
 | [S1](s1-coque.md) | Coque auto-redressante à **ailes inondables**, sans quille | P1, P2, P3, P24, P28 | 265-675 € |
+| [S1b](s1b-crete.md) | Carène **tortue à crête** *(candidate)* | P1, P2, P3, P10, P24, P28 | 400-900 € (matériaux, non sourcé) |
 | [S2](s2-couplage.md) | Couplage magnétique (pod immergé) | P5, P3, P7, P14 | 30-60 € (DIY) |
 | [S3](s3-moteur.md) | Motorisation brushless bas-Kv + réduction | P4 | 70-190 € |
 | [S4](s4-helice.md) | Protection hélice (tuyère + coupe-fil) | P6, P24, P25 | 20-60 € |
@@ -32,7 +33,7 @@ Chaque fiche indique les problèmes traités, le principe, la faisabilité pour 
 
 ## Solutions à effet multiple (priorité haute)
 
-- **S1** : supprime l'appendice qui accroche les filets (**P24**) *et* double la surface solaire disponible (**P10**)
+- **S1** : supprime l'appendice qui accroche les filets (**P24**) *et* double la surface solaire disponible (**P10**). **S1b**, candidate concurrente, vise le même effet sans trous
 - **S2** : supprime le joint d'arbre de **propulsion ET de gouvernail**
 - **S6** : redondance simultanée de **production ET de stockage**
 - **S16/propulseur d'appoint** : sert de secours propulsion + direction différentielle + extraction de filet

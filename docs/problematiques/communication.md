@@ -21,6 +21,9 @@
 
 Causes sous-jacentes : panne/avarie d'antenne satellite, modem noyé, alimentation coupée.
 
+!!! warning "Dix jours de silence suffisent"
+    La règle (**plus de 10 jours consécutifs**, ou plus de 15 cumulés) élimine un bateau **qui navigue encore**. Il faut donc **doubler la liaison satellite**, ou au moins **son alimentation**, pour qu'une panne unique ne coûte pas la course. La balise [S18](../solutions/s18-balise.md) est la seconde liaison naturelle, si ses positions parviennent aussi aux organisateurs au moins toutes les 6 h (**sa cadence prévue de 3 h le permet**).
+
 **Solution principale :** [S14 - Liaison satellite](../solutions/s14-satellite.md) · [S18 - Balise de survie](../solutions/s18-balise.md)
 
 ---

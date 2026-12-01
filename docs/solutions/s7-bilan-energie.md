@@ -198,6 +198,6 @@ L'ancienne fiche S7 proposait de récupérer de l'énergie sur l'arbre d'hélice
 
 - **SeaCharger** : 2 × 100 W Renogy, 500 Wh LiFePO4, 2 413 nm en 41,4 jours à 2,11 nœuds de moyenne (Half Moon Bay → Hawaï) - calibration du modèle de vitesse
 - **McMillan 2025** : 532 Wh, 13 322 km - « pas tout à fait assez de batterie pour avancer plein pot toute la nuit »
-- **Sailbuoy SB Met** : seule réussite Microtransat, doctrine d'ultra-basse consommation
+- **Sailbuoy SB Met** : première réussite Microtransat (voile, 2018), doctrine d'ultra-basse consommation
 - Fiches constructeur : SunPower E-Flex, Victron SmartSolar 75/15, Genasun GV-5 Li, Hitec D845WP, RockBLOCK 9603
 - Watt&Sea Cruising (120 W à 5 nœuds) - utilisé ici pour **écarter** l'hydrogénération, pas pour la justifier

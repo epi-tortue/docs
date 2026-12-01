@@ -6,7 +6,8 @@ Epi'Tortue est un projet pour le **Microtransat Challenge** : concevoir, constru
 
 | Critère | Valeur |
 |---|---|
-| Longueur hors-tout | < 2,4 m (règlement Microtransat) |
+| Longueur hors-tout | ≤ 2,4 m, safrans et antennes compris (règlement Microtransat) |
+| Carène | **En cours de choix** : [S1](../solutions/s1-coque.md) ailes inondables ou [S1b](../solutions/s1b-crete.md) tortue à crête |
 | Propulsion | Électrique solaire - moteur brushless + couplage magnétique |
 | Route visée | Ouest→Est (Terre-Neuve → Irlande, ~2 700 nm) |
 | Durée estimée | 80 à 185 jours |
@@ -18,7 +19,7 @@ Epi'Tortue est un projet pour le **Microtransat Challenge** : concevoir, constru
 ## Les trois grandes leçons de l'historique
 
 !!! danger "Aucun bateau motorisé n'a jamais terminé le Microtransat"
-    Sur plus de 30 tentatives depuis 2010, une seule réussite : *SB Met* (voilier, 2018). La classe motorisée reste entièrement à conquérir.
+    Sur plus de 30 tentatives depuis 2010, deux réussites, toutes deux à la voile : *SB Met* (2018) et *C-Star PC13* (2026, confirmation du jury attendue). La classe motorisée reste entièrement à conquérir.
 
 Les bateaux n'échouent pas parce qu'ils sont trop lents. Ils échouent pour trois familles de raisons :
 

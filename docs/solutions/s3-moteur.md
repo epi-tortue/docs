@@ -31,6 +31,14 @@ Piloter le moteur via l'autopilote (ESC en PWM standard) est trivial sous ArduPi
 !!! tip "Prévoir une chaîne de propulsion de rechange complète"
     À bord ou en stock avant le départ.
 
+## Option : deux propulseurs
+
+Deux propulseurs en tuyère, écartés d'environ 0,3-0,4 m sous l'arrière, assureraient **propulsion et direction** (direction différentielle, sans safran : voir [S5](s5-barre.md)).
+
+- **Pour :** une panne moteur n'arrête plus le bateau ; chaque ESC mesure son courant, ce qui permet de détecter une **hélice hors de l'eau** (effondrement du courant)
+- **Contre :** deux chaînes motrices à acheter, étancher et qualifier au banc ; **deux points d'accroche**, donc un **coupe-ligne par arbre** ([S4](s4-helice.md))
+- **À vérifier :** tuyères immergées jusqu'à ~15-20° de gîte, et rendement de deux petites hélices face à une grande hélice lente
+
 ## Coût estimatif
 
 | Poste | Fourchette |

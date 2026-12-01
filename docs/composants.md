@@ -7,7 +7,7 @@
 
 | Poste | Fiche | Basse | Haute |
 |---|---|---:|---:|
-| Coque mousse+verre+époxy, ailes inondables, lest **interne** | [S1](solutions/s1-coque.md) | 265 € | 675 € |
+| Coque mousse+verre+époxy, ailes inondables, lest **interne** *(carène en cours de choix ; [S1b](solutions/s1b-crete.md) : 400-900 € de matériaux, non sourcé, hors total)* | [S1](solutions/s1-coque.md) | 265 € | 675 € |
 | Couplage magnétique (DIY) + pod | [S2](solutions/s2-couplage.md) | 30 € | 60 € |
 | Moteur brushless + ESC + hélice + réduction | [S3](solutions/s3-moteur.md) | 70 € | 190 € |
 | Protection hélice (tuyère + coupe-fil) | [S4](solutions/s4-helice.md) | 20 € | 60 € |
@@ -176,6 +176,9 @@ flowchart TD
 | **+** | Fiabilité éprouvée, zéro étanchéité d'arbre, courbes de conso publiées, inox 316 |
 | **-** | Cher pour un moteur, roulements plastiques à considérer comme consommable sur très longue durée, sensible aux algues aspirées |
 
+!!! note "Option deux propulseurs"
+    Si la [direction différentielle sans safran](synthese/decisions.md#safran-ou-direction-differentielle) est choisie, ce poste et l'ESC (§5) **passent à deux**, et les servos de gouvernail (§6) disparaissent. Le *Basic ESC* retenu **n'a pas de télémétrie** : la détection d'hélice hors de l'eau impose **une mesure de courant par ESC**. Prix inchangés ici, variante non chiffrée.
+
 **Concurrence :** clone AliExpress du T200 (~60-90 €, qualité variable - risque élevé pour une mission sans récupération facile), moteur de pompe de cale modifié (~30 €, la solution "historique" que le T200 a remplacée), T500 (~690 €, surdimensionné), POD moteur ligne d'arbre DIY (joint tournant = risque).
 
 ---
@@ -217,6 +220,9 @@ flowchart TD
 |---|---|
 | **+** | Rendement au top, léger, flexible 30 %, prix contenu (99 € constatés) |
 | **-** | Durée de vie ETFE < panneau verre (délamination UV/sel à 3-5 ans - acceptable pour la mission), piétinable avec précaution seulement |
+
+!!! note "Masse des panneaux : une contrainte de redressement"
+    Le calcul 2D de [S1b](solutions/s1b-crete.md) indique qu'au-delà d'environ **10 kg de panneaux tout en haut**, le bateau devient instable même droit (estimation 2D). Panneaux **souples ou semi-souples uniquement, sans verre ni cadre alu**, pesés avec leur câblage avant collage. À titre de comparaison, [Testa](https://github.com/epi-tortue/Testa) suppose 2 kg/m² (hypothèse de modèle).
 
 **Concurrence :** Solara M-Series 50 W (~509 €, le vrai marine-grade allemand piétinable - si le budget suit un jour), panneau rigide verre 50 W (~60 €, lourd et cassant sur un petit bateau), souple AliExpress ETFE (~40 €, rendement et tenue au sel aléatoires).
 

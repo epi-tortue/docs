@@ -5,6 +5,9 @@
 !!! note "Stade actuel : avant-projet / page blanche"
     Le bateau n'existe pas encore. Le projet en est à ses débuts. Les seuls livrables actuels sont les **documents d'analyse** (dont ce site fait partie).
 
+!!! info "Carène en cours de choix"
+    Une étude a mis en évidence la **défaillance silencieuse** des ailes inondables ([S1](../solutions/s1-coque.md)) et propose une alternative, la [tortue à crête (S1b)](../solutions/s1b-crete.md). Prochaine marche : la **maquette 1:3 modulaire** ([J1b](../synthese/jalons.md)). Rien n'est figé avant.
+
 Cette situation est **normale et saine** pour un projet pluriannuel. Toutes les équipes de référence ont commencé ainsi :
 
 - L'**ENSTA Bretagne** a construit *Breizh Spirit I* comme simple **plateforme de test** avant d'en dériver deux bateaux
@@ -30,6 +33,8 @@ Le bateau doit fonctionner **seul pendant 2,5 à 4 mois** dans l'un des milieux 
     
     C'est la cause d'échec **la plus citée par les organisateurs**.
     
+    Le **ramassage par des pêcheurs** y est plus fréquent que l'accrochage dans un filet ([P24](../problematiques/menaces.md)).
+
     → Problèmes [P22](../problematiques/securite.md), [P23](../problematiques/securite.md), [P24](../problematiques/menaces.md)
 
 === "Mécanique"

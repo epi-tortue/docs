@@ -2,6 +2,11 @@
 
 **Répond à :** [P1](../problematiques/structure.md) (survie coque), [P2](../problematiques/structure.md) (auto-redressement), [P3](../problematiques/structure.md) (ouvertures), [P24](../problematiques/menaces.md) (enchevêtrement), [P28](../problematiques/survie.md) (flottabilité)
 
+!!! warning "Carène en cours de choix : une défaillance silencieuse identifiée"
+    Le redressement de S1 dépend de trous **mouillés en permanence**. S'ils se bouchent (anatifes, sargasses, sel, évent d'air obstrué), le bateau retourné flotte sur environ 0,80 m de large et **reste à l'envers**, sans aucun symptôme préalable.
+
+    Deux réponses sont à l'étude : la [carène tortue à crête (S1b)](s1b-crete.md), et les [variantes durcies C3 et C4](#variantes-durcies-c3-c4) ci-dessous. **Le choix se fera à la maquette** ([J1b](../synthese/jalons.md)) : rien n'est figé avant.
+
 !!! success "Une seule décision de conception qui résout trois problèmes"
     Supprimer la quille lestée supprime **l'appendice qui accroche les filets** (P24), libère un **pont solaire large et plat** (P10) et n'oblige plus à emporter 15 kg de plomb. L'auto-redressement est obtenu autrement : par des **ailes qui s'inondent** au chavirage.
 
@@ -84,6 +89,19 @@ avec \(C_d \approx 0{,}6\), \(A\) la section totale des trous, \(h\) la hauteur 
     Anatifes, sargasses, sel cristallisé : **c'est la défaillance silencieuse** du concept. On perd l'auto-redressement sans aucun symptôme visible en télémétrie, et on ne s'en aperçoit qu'au premier knockdown.
 
     **Mitigations :** surdimensionner (Ø8 mm minimum, jamais Ø4), multiplier le nombre de trous (redondance), chanfreiner les bords, appliquer un revêtement *foul-release* siliconé sur tout le pourtour des trous ([S17](s17-fouling.md)), et **placer un capteur de niveau dans chaque aile** pour détecter en télémétrie une aile qui reste pleine.
+
+## Variantes durcies (C3, C4)
+
+Deux façons de garder le principe de l'inondation en réduisant le risque d'obstruction. Elles sont à comparer à [S1b](s1b-crete.md) sur la même maquette.
+
+| Variante | Principe | Limite |
+|---|---|---|
+| **C3 - ailes durcies** | Ouvertures sur les faces **côté pont**, fentes larges (≥ 15-25 mm), évents dédiés, drains en bec de canard, cuivre autour des ouvertures | Le redressement dépend toujours d'ouvertures |
+| **C4 - ailes asymétriques** | Une aile inondable, une aile **scellée en mousse** : la dissymétrie amorce la rotation (inspiré du [brevet PowerVision US 11 273 889](https://patents.google.com/patent/US11273889)) | Le brevet associe une cavité inondable à une cavité **étanche** (air ou composants) et s'appuie **aussi sur une hélice** inversée. La mousse y est un complément optionnel |
+
+Les dimensions de C3 viennent du rapport d'étude et n'ont pas été essayées. Attention à la compatibilité entre le cuivre et le *foul-release* préconisé plus haut.
+
+Le modèle [Testa](https://github.com/epi-tortue/Testa) signale un piège voisin, **trous ouverts** : tant que les ailes ne sont pas remplies, le bateau a en général un équilibre stable vers 150-160°, et le remplissage prend de l'ordre de la minute. Des évents sont nécessaires pour laisser sortir l'air.
 
 ## Méthode de conception
 
@@ -217,6 +235,9 @@ Partenaires à démarcher : **ENSTA Bretagne** (Lab-STICC, Breizh Spirit), **Éc
 
 !!! danger "Statut réel du concept de référence"
     aXatlantic **n'a pas encore traversé** : leur tracker affiche toujours *« still in dry dock »*, et leur coque fait 2,8 m - **hors gabarit Microtransat**. On reprend un principe validé en bassin et sur maquette, pas une traversée réussie. L'essai de chavirage grandeur nature n'est donc **pas optionnel** : c'est un jalon go/no-go.
+
+!!! info "Vérification de la source au 1/12/2026"
+    Le rapport d'étude n'a trouvé **aucune source externe** sur aXatlantic. Le site [axatlantic.de](https://axatlantic.de) **répond** et décrit bien les ailes percées, le pont interne et l'optimisation CAESES. Son suivi affiche toujours *« Still in dry dock »*. Deux nuances : le seul essai physique qu'il décrit est un premier prototype dans un **évier de cuisine** (la mention « validé en bassin » n'y est pas étayée), et c'est le **projet de deux étudiants** de ces universités, sponsorisé par Friendship Systems et le groupe DMS.
 
 ## Exemples & sources
 

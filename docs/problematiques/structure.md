@@ -31,10 +31,12 @@
 !!! warning "La solution classique crée le problème P24"
     La méthode éprouvée - un bulbe lesté bas - est aussi **le meilleur crochet à filets qu'on puisse dessiner** ([P24](menaces.md)). Le projet a donc écarté la quille au profit d'une carène à **ailes inondables** : au chavirage, les ailes se remplissent par des trous percés au-dessus de la flottaison, la flottabilité ne subsiste que sur un pont interne bas, et la position retournée devient instable.
 
-**Solution principale :** [S1 - Coque à ailes inondables](../solutions/s1-coque.md)
+**Solutions candidates :** [S1 - Coque à ailes inondables](../solutions/s1-coque.md) · [S1b - Tortue à crête](../solutions/s1b-crete.md)
 
 !!! danger "Nouveau mode de défaillance à surveiller"
     Ce choix introduit un risque qui n'existait pas avec une quille : **des trous de vidange obstrués par le fouling** font perdre l'auto-redressement **sans aucun symptôme** jusqu'au premier knockdown. D'où les capteurs de niveau d'aile en télémétrie prévus en S1.
+
+    Ces capteurs ont une limite : ils détectent une aile qui **reste pleine**, pas un trou bouché sur une aile **sèche**. La défaillance reste donc silencieuse, et un bateau retourné avec ses trous bouchés **reste à l'envers** (~0,80 m de largeur d'appui). C'est ce qui motive la [tortue à crête (S1b)](../solutions/s1b-crete.md), qui ne dépend d'aucune ouverture. Le choix se fera sur maquette ([J1b](../synthese/jalons.md)).
 
 ---
 
@@ -49,4 +51,4 @@
 
 **Impact.** Fiabilité électronique et flottabilité directement en jeu ; cause racine fréquente d'autres défaillances (voir [Domaine E](electronique.md)).
 
-**Solutions :** [S1 - Coque](../solutions/s1-coque.md) · [S2 - Couplage magnétique](../solutions/s2-couplage.md) · [S9 - Étanchéité](../solutions/s9-etancheite.md)
+**Solutions :** [S1 - Coque](../solutions/s1-coque.md) · [S1b - Tortue à crête](../solutions/s1b-crete.md) · [S2 - Couplage magnétique](../solutions/s2-couplage.md) · [S9 - Étanchéité](../solutions/s9-etancheite.md)

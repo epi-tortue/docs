@@ -65,7 +65,7 @@ Données : **gratuites**. Mothership : coût logistique ponctuel (affrètement).
 
 ## Exemples & sources
 
-- **SB Met** : route estivale Ouest→Est - seule réussite
+- **SB Met** : route estivale Ouest→Est - seule réussite **sur cette route** (*C-Star PC13* a réussi en Est→Ouest en 2026, jury à confirmer)
 - **Peruagus** : contournement Sargasses/pêche/rails ; 91 % d'ouragan sur Est→Ouest
 - **Historique des échouages depuis la Manche** : *Snoopy Sloop*, *That'll Do*, *Endeavour*, *Return to Sender* - *microtransat.org/history*
 - **Règle des 40 nm autonomes** : règlement Microtransat

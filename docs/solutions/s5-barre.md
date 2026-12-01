@@ -28,6 +28,25 @@ Stabilité de route par :
 - Réglages d'asservissement : bande morte sur le cap, filtrage, limitation de la vitesse de braquage
 - Paramètres ArduPilot : `NAVL1_DAMPING`, `WP_OVERSHOOT`, `PIVOT_TURN_ANGLE`
 
+### (4) Option à trancher : direction différentielle sans safran
+
+Le rapport d'étude montre que les pertes documentées ne viennent pas d'abord du chavirage, mais des **safrans**, de l'électronique, des connecteurs, du fouling et des **pêcheurs qui ramassent les drones**. D'où cette option :
+
+- **Deux propulseurs en tuyère**, écartés d'environ 0,3-0,4 m sous l'arrière
+- Cap tenu par **poussée différentielle** : **plus de safran**, donc plus d'actionneur de barre, de tringlerie ni d'ouverture associée
+- **Deux ailerons courts en V**, fixes et inclinés pour faire glisser cordages et sargasses
+- **Hélice hors de l'eau détectée par le courant** consommé par chaque ESC
+
+| Risque | Mitigation |
+|---|---|
+| **Deux points d'accroche** au lieu d'un | Tuyères, un **coupe-ligne par arbre** ([S4](s4-helice.md)) |
+| Tuyère déjaugée en gîte : perte de poussée **et** de direction | Vérifier l'immersion jusqu'à ~15-20° de gîte (**reste à faire**) |
+| Un propulseur perdu : direction différentielle perdue | Mode dégradé à démontrer : cap tenu sur un seul propulseur avec les ailerons |
+| Moteur arrêté (énergie basse) : plus de gouverne du tout | Délestage qui préserve un minimum de poussée ([S8](s8-gestion-energie.md)) |
+| Louvoiement, surconsommation | Réglage `PIVOT_TURN_ANGLE`, mesure en bassin |
+
+Dimensions issues du rapport d'étude, non essayées. Arbitrage : [Décisions à trancher](../synthese/decisions.md#safran-ou-direction-differentielle).
+
 ## Faisabilité
 
 L'anti-louvoiement logiciel est **100 % logiciel** : c'est du réglage de paramètres ArduPilot Rover.

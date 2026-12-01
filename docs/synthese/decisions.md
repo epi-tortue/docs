@@ -6,19 +6,22 @@ Ces décisions doivent être arrêtées avant de figer la conception (jalon J0).
 
 ## Taille du bateau
 
-**Options :** 1 m initial vs ~1,5-2 m
+**Options :** 1 m initial vs ~1,5-2 m vs **jusqu'à ~2,35 m**
 
 Monter en taille **aide toutes les fonctions** :
 
-| Critère | 1 m | ~1,5-2 m |
-|---|---|---|
-| Surface solaire | Faible | Plus grande |
-| Tenue à la mer | Limitée | Meilleure |
-| Vitesse de coque | ~2,4 nœuds | ~3,4 nœuds (à 2 m) |
-| Complexité | Moindre | Plus grande |
+| Critère | 1 m | ~1,5-2 m | ~2,35 m |
+|---|---|---|---|
+| Surface solaire | Faible | Plus grande | La plus grande |
+| Tenue à la mer | Limitée | Meilleure | La meilleure |
+| Vitesse de coque | ~2,4 nœuds | ~3,4 nœuds (à 2 m) | Légèrement supérieure à celle de 2 m |
+| Complexité | Moindre | Plus grande | Plus grande (transport, mise à l'eau) |
 
 !!! tip "Recommandation"
     Viser **~1,5-2 m** pour la première vraie tentative, après un **prototype plus petit** pour valider le logiciel.
+
+!!! info "Option 2,35 m (rapport d'étude)"
+    Une coque de 2,0 m laisse environ **0,4 m inutilisé**. Le rapport propose **jusqu'à ~2,35 m, antennes comprises dans les 2,4 m**. La longueur hors-tout du règlement inclut tout ce qui dépasse : safrans, bout-dehors, antennes. Contrepartie : le handicap (temps × √L / √2,4) avantage les bateaux courts, avec une longueur L mesurée **hors antennes et équipements au-dessus du pont**.
 
 ---
 
@@ -69,6 +72,8 @@ l'azimut est esclave du **cap**, imposé par la route et non par le soleil.
     pas de windage parasite à 1,5 nd, pas de prise aux déferlantes ni aux filets,
     et aucun perçage du stratifié ([S9](../solutions/s9-etancheite.md)).
 
+    La [carène S1b](../solutions/s1b-crete.md), si elle était choisie, **rouvrirait ce point** : crête de ~20 cm, ombre portée et cellules hors du plan du pont, à simuler.
+
     Justification complète : [Annexe - Simulation solaire](simulation-solaire.md).
 
 ---
@@ -100,6 +105,44 @@ l'azimut est esclave du **cap**, imposé par la route et non par le soleil.
 
 ---
 
+## Carène : S1 ailes inondables, S1 durcie (C3/C4) ou S1b tortue à crête
+
+*(ouverte)*
+
+| Critère | [S1](../solutions/s1-coque.md) ailes inondables | [S1 durcie C3/C4](../solutions/s1-coque.md#variantes-durcies-c3-c4) | [S1b](../solutions/s1b-crete.md) tortue à crête |
+|---|---|---|---|
+| Redressement intact | Oui si inondation complète | À démontrer | Oui (**estimation 2D**) |
+| Trous bouchés | **Reste à l'envers** | Risque réduit, pas supprimé | Sans objet |
+| Défaillance silencieuse | Oui | Moins probable | Prise d'eau lente de la mousse |
+| Accrochage | Quasi nul | Quasi nul | Quasi nul, bords de plateaux à soigner |
+| Surface solaire | ~1,15 m² | Voisine de S1 | Visée équivalente, ombre de crête à chiffrer |
+| Fardage | Faible | Faible | **Crête de ~20 cm** |
+| Fabrication | Caissons complexes | Encore plus complexe | Plus simple |
+| Maturité | Maquette (aXatlantic) | Papier (C3), brevet voisin (C4) | Calcul 2D, jamais navigué |
+
+!!! tip "Recommandation"
+    **Trancher par la maquette 1:3 modulaire ([J1b](jalons.md)), sans figer avant.** Aucune commande de moules tant que la matrice de défaillances n'est pas passée. Critère : redressement à **100 % dans chaque cas de défaillance unique**.
+
+---
+
+## Safran ou direction différentielle
+
+*(ouverte)*
+
+| Critère | Safran(s) et actionneur ([S5](../solutions/s5-barre.md)) | Deux tuyères, direction différentielle, sans safran |
+|---|---|---|
+| Panne mécanique dominante | Safran et actionneur, **tueur n°1 historique** | Supprimée |
+| Redondance propulsion | Non, sans propulseur d'appoint | Oui, partielle |
+| Gouverne moteur arrêté | Oui, si le bateau a de l'erre | **Aucune** |
+| Points d'accroche | Safran et pod | **Deux tuyères** et ailerons en V |
+| Effet de la gîte | Faible | Tuyères immergées jusqu'à ~15-20° : **à vérifier** |
+| Détection d'anomalie | Capteur d'angle de barre | Courant de chaque ESC |
+
+!!! tip "Recommandation"
+    **Essayer les deux tuyères** en bassin, y compris avec **un propulseur coupé**, avant d'abandonner le safran.
+
+---
+
 ## Largeur de coque & ailes
 
 **Options :** coque nue étroite vs **carène à ailes inondables** ([aXatlantic](https://axatlantic.de))
@@ -112,7 +155,9 @@ l'azimut est esclave du **cap**, imposé par la route et non par le soleil.
 | Auto-redressement | Éprouvé | Validé en maquette seulement |
 | Fabrication | Simple | Moules complexes |
 
-!!! tip "Recommandation - décision prise"
+!!! tip "Recommandation initiale - rouverte"
+    Cette décision écarte la quille lestée, mais **le choix entre S1, S1 durcie et S1b est rouvert** (voir [ci-dessus](#carene-s1-ailes-inondables-s1-durcie-c3c4-ou-s1b-tortue-a-crete)).
+
     **Ailes inondables** ([S1](../solutions/s1-coque.md)). Réversible jusqu'au jalon [J1b](jalons.md) : si l'essai de chavirage grandeur nature échoue, retour à la quille lestée avec perte de surface solaire assumée.
 
 ---
@@ -136,10 +181,10 @@ l'azimut est esclave du **cap**, imposé par la route et non par le soleil.
 | Prestige | Plus élevé | Standard |
 | Contrainte | Données publiques seulement | Re-routage à distance autorisé |
 | Tolérance aux bugs | Nulle | Plus grande |
-| Référence | Aucune réussite | SB Met a réussi ici |
+| Référence | C-Star PC13 (2026, voile, **jury à confirmer**) | SB Met a réussi ici |
 
 !!! tip "Recommandation"
-    À arbitrer selon l'**ambition et la maturité logicielle**. L'unique réussite (SB Met) était en non-habitée.
+    À arbitrer selon l'**ambition et la maturité logicielle**. Les deux réussites, *SB Met* (non-habitée) et *C-Star PC13* (autonome), sont des **voiliers** : aucune référence motorisée, quelle que soit la division.
 
 ---
 

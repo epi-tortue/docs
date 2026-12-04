@@ -7,6 +7,17 @@
 
     Deux réponses sont à l'étude : la [carène tortue à crête (S1b)](s1b-crete.md), et les [variantes durcies C3 et C4](#variantes-durcies-c3-c4) ci-dessous. **Le choix se fera à la maquette** ([J1b](../synthese/jalons.md)) : rien n'est figé avant.
 
+!!! warning "Étude Testa du 3/12/2026 : S1 NO-GO en calcul, décision de l'équipe en attente"
+    L'[étude de comparaison des concepts](https://github.com/epi-tortue/Testa/blob/main/docs/README.md) de Testa (3 décembre 2026) a comparé 8 concepts de coque, tous à 0,90 m de largeur hors-tout et avec la même propulsion (deux tuyères). Ce sont des **calculs**, rien n'est encore mesuré.
+
+    - **R0, le modèle de S1, est NO-GO.**
+        - Phase 1 : son meilleur candidat échoue six cas dégradés, dont trous bouchés (D1 et D2).
+        - Phase 2 : l'optimiseur n'a trouvé qu'une coque de 1,08 m qui n'avance plus par travers de 10 m/s (vitesse utile 0 m/s pour 0,3 m/s exigés).
+    - **Les variantes durcies C3 et C4 sont NO-GO** dès la phase 1 : aucun candidat GO sur 8 192 tirages.
+    - **Les quatre concepts à crête (famille S1b) sont GO** et tiennent tous les cas dégradés éliminatoires. C1 est en tête.
+
+    Si l'équipe valide ces résultats, **S1b (C1) devient la solution de coque, et S1 passe en alternative.** Tant qu'elle ne l'a pas fait, cette page reste en l'état. Voir la [vue globale](../global/index.md#7-decisions-a-prendre-et-mises-a-jour-du-site).
+
 !!! success "Une seule décision de conception qui résout trois problèmes"
     Supprimer la quille lestée supprime **l'appendice qui accroche les filets** (P24), libère un **pont solaire large et plat** (P10) et n'oblige plus à emporter 15 kg de plomb. L'auto-redressement est obtenu autrement : par des **ailes qui s'inondent** au chavirage.
 
@@ -103,6 +114,8 @@ Les dimensions de C3 viennent du rapport d'étude et n'ont pas été essayées. 
 
 Le modèle [Testa](https://github.com/epi-tortue/Testa) signale un piège voisin, **trous ouverts** : tant que les ailes ne sont pas remplies, le bateau a en général un équilibre stable vers 150-160°, et le remplissage prend de l'ordre de la minute. Des évents sont nécessaires pour laisser sortir l'air.
 
+Depuis décembre 2026, Testa ne modélise plus seulement les ailes inondables. Il compare 8 concepts, dont C3 et C4. Dans le cas modélisé (8 fentes de 20 × 100 mm et 4 évents de 20 mm par aile), les deux variantes sont **NO-GO** à 0,90 m de largeur hors-tout. C3 échoue six cas dégradés, C4 deux (eau dans un volume scellé, D3 et D4). Les dimensions des fentes et des évents sont « à caler » dans le modèle. Voir les [résultats de la phase 1](https://github.com/epi-tortue/Testa/blob/main/docs/04-resultats-phase1.md) (calcul du 2/12/2026).
+
 ## Méthode de conception
 
 L'auto-redressement ne se constate pas, il **se calcule** avant de stratifier.
@@ -191,7 +204,7 @@ Partenaires à démarcher : **ENSTA Bretagne** (Lab-STICC, Breizh Spirit), **Éc
 - Tissu de verre E-glass (200-300 g/m²) + roving pour les ailes
 - Résine époxy + durcisseur, microballons pour les congés
 - Gelcoat ou peinture polyuréthane UV haute visibilité ([S15](s15-ais.md))
-- **Lest interne** : plomb coulé ou plaques inox boulonnées au fond de coque (~5-10 kg selon calcul GZ) - **à l'intérieur**, rien ne dépasse
+- **Lest interne** : plomb coulé ou plaques inox boulonnées au fond de coque (~5-10 kg selon calcul GZ) - **à l'intérieur**, rien ne dépasse. Pour comparaison, les optimums de Testa (3/12/2026) finissent tous près de la borne de 10 kg : 9,9 kg de plomb **coulé** dans le V pour C1. Avec des lingots du commerce, G monte de 0,5 à 0,9 cm (calculé)
 - 2 × capteur de niveau d'eau dans les ailes (2 électrodes inox + GPIO, ~2 €)
 - Consommables, outillage fil chaud/CNC du fab-lab
 

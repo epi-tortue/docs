@@ -5,6 +5,14 @@
 !!! warning "Concept candidat, pas retenu"
     S1b (repérée **C1** dans le rapport d'étude) est en concurrence avec [S1](s1-coque.md) et ses [variantes durcies C3/C4](s1-coque.md#variantes-durcies-c3-c4). Le choix se fera à la **maquette 1:3 modulaire** ([J1b](../synthese/jalons.md)). Cette configuration n'a **jamais navigué**.
 
+!!! warning "Étude Testa du 3/12/2026 : la crête en tête du calcul 3D, décision de l'équipe en attente"
+    L'[étude de comparaison des concepts](https://github.com/epi-tortue/Testa/blob/main/docs/README.md) de Testa a calculé 8 concepts en 3D, à 0,90 m de largeur hors-tout, avec deux tuyères. Ce sont des **calculs**, rien n'est encore mesuré.
+
+    - Les **4 concepts à crête** sont GO et tiennent tous les cas dégradés éliminatoires (D1 à D8). C1 obtient 213,7 points, C1-bas 208,5, C5 196,1 et C1-court 169,5.
+    - S1 (R0) et ses variantes C3 et C4 sont **NO-GO**.
+
+    **C1 est le choix par défaut, C1-bas une alternative de même valeur.** Leur écart de 2,5 % vient entièrement du modèle de vent, qui n'est pas calé. Si l'équipe valide ces résultats, S1b (C1) devient la solution de coque.
+
 ## Pourquoi une alternative à S1
 
 Le redressement de S1 dépend de trous **mouillés et ouverts en permanence**. S'ils se bouchent (anatifes, sargasses, sel, évent d'air obstrué), le bateau retourné flotte sur environ 0,80 m de large et **reste à l'envers**. C'est une défaillance **ponctuelle et silencieuse**.
@@ -63,11 +71,11 @@ Sauf mention contraire, ce tableau est une **appréciation de conception**, à c
 | Redressement intact | Oui, si les ailes s'inondent | Oui en calcul 2D (GZ > 0 de 0° à 180°) |
 | Redressement dégradé | **Perdu si les trous sont bouchés** (silencieux) | Ne dépend d'aucune ouverture ; prise d'eau **lente** si la peau est abîmée |
 | Accrochage | Quasi nul | Quasi nul sous l'eau ; bords de plateaux à soigner |
-| Solaire | ~1,15 m² (valeur [S1](s1-coque.md)) | Visé équivalent ; **ombre de la crête à chiffrer** |
+| Solaire | ~1,15 m² (valeur [S1](s1-coque.md)) | Testa (C1, 0,90 m) : 1,68 m² projetés, ombre de la crête **estimée à 16 %** de perte |
 | Traînée | Plus élevée (surface mouillée) | Moins de surface mouillée ; **fardage de la crête en plus** |
 | Fabrication | Caissons d'ailes creux, complexes | Plus simple : crête mousse + plateaux |
 | Coût matériaux | 265-675 € (maquette comprise) | 400-900 € (**estimation non sourcée**) |
-| Maturité | Maquette (aXatlantic), jamais en traversée | **Calcul 2D seulement** ; briques éprouvées séparément |
+| Maturité | Maquette (aXatlantic), jamais en traversée | Calcul 2D, puis **calcul 3D Testa** (3/12/2026) ; contrôle FreeCAD partiel (4/12/2026) ; briques éprouvées séparément ; aucune mesure |
 
 ## Origine : un assemblage de briques éprouvées
 
@@ -94,8 +102,54 @@ Coupe simplifiée, masses proches de [Testa](https://github.com/epi-tortue/Testa
 | Pont plat | **Stable à l'envers** dès ~135° |
 | **Crête en mousse pleine** (recommandée) | Un peu moins de GZ (~3,5 kg en haut), mais ne peut pas se remplir d'un coup |
 
-!!! warning "Ordres de grandeur en 2D"
-    À confirmer en **3D avec [Testa](https://github.com/epi-tortue/Testa)**, puis sur maquette. Testa modélise aujourd'hui une coque à pont bombé et ailes, avec une largeur hors-tout limitée à 0,80 m : il faut lui **ajouter la crête et les plateaux minces**, et relever cette limite pour tester 0,90 m.
+!!! warning "Ordres de grandeur en 2D, dépassés par le calcul 3D"
+    Ces chiffres 2D sont conservés pour l'historique. Depuis le 3/12/2026, [Testa](https://github.com/epi-tortue/Testa) modélise en 3D la crête, les plateaux minces et la largeur de 0,90 m. Voir la section suivante.
+
+## Calcul 3D Testa (3/12/2026)
+
+Sources : [docs/ de Testa](https://github.com/epi-tortue/Testa/blob/main/docs/README.md), pages
+[5. Optimisation](https://github.com/epi-tortue/Testa/blob/main/docs/05-resultats-optimisation.md) et
+[6. Recommandation](https://github.com/epi-tortue/Testa/blob/main/docs/06-recommandation.md). Tout est **calculé** :
+aucune mesure.
+
+| Grandeur | C1 optimisé | Départ 2D |
+|---|---|---|
+| Crête | ~21-23 cm de large × 23 cm de haut, sur 2,20 m | ~30 × 20 cm sur ~1,8 m |
+| Plateaux | 18 mm, 0,90 m hors-tout | 15-20 mm, ~0,90 m |
+| Coque | 2,35 m × 0,46 m au pont, V de 26°, tumblehome −10° | U arrondi ~0,50 m |
+| LOA | 2,380 m (tuyères et 3 cm d'antennes compris) | – |
+| Masse / KG | 50,3 kg (dont 9,9 kg de plomb coulé) / 16,0 cm | 35-43 kg |
+| GZ | > 0 de 0° à 180° ; GZ min [90°, 170°] = 3,1 cm avec KG + 1 cm | > 0, ~65 mm de marge vers 150-165° |
+| Production / traînée | 735 Wh/j ; 2,96 Wh/km à 1 m/s | – |
+
+**Ce que le calcul a ajouté :**
+
+- **Crête en 8 tronçons étanches.** D'un seul bloc, une crête dont 25 % du volume se remplit d'eau fait
+  chavirer tous les concepts (−4,7 cm de GZ). En 8 tronçons, avec la masse des cloisons (~0,8 kg), le pire
+  tronçon à 25 % d'eau garde +1,4 cm de GZ.
+- **Lest coulé dans le V.** Avec des lingots du commerce, G monte de 0,5 à 0,9 cm.
+- **Limite de redressement : crête de 18,4 cm** (17,7 à 19,2 cm pour une erreur de KG de ±2 cm). Une crête de
+  12 cm est donc bien insuffisante, ce que donnait déjà le 2D.
+- **Marges minces.** Une crête plus lourde, des panneaux à 3 kg/m², un Cd de fardage de 1,4 ou un G plus haut
+  de 2 cm font perdre un critère (marge de GZ, gîte, franc-bord), mais pas le redressement. Il faut **peser une
+  éprouvette** de crête et de panneau.
+
+**Ce qui reste incertain :**
+
+- le modèle de vent (il départage C1 et C1-bas) ;
+- la traînée des appendices ;
+- l'ombrage ;
+- la structure des plateaux ;
+- les vagues et la dynamique, absentes du calcul ;
+- l'intégration du pont trapèze.
+
+!!! warning "Contrôle FreeCAD (4/12/2026) et prochaine étape"
+    Ship Workbench (dépôt [free-cad-sim](https://github.com/epi-tortue/free-cad-sim)) retrouve la courbe GZ de
+    Testa **jusqu'à 15° de gîte**, à 1 mm près. Au-delà, les deux courbes divergent : le solide FreeCAD n'a pas
+    les plateaux et son assiette est bloquée. La coque a depuis été retouchée dans FreeCAD pour la maquette.
+
+    **Prochaine étape décidée :** recalculer la coque FreeCAD dans Testa. Si les calculs concordent, imprimer la
+    maquette 1:3 ([J1b](../synthese/jalons.md)).
 
 ## La masse des panneaux, contrainte de conception
 
@@ -107,7 +161,7 @@ Le calcul 2D montre qu'au-delà d'**environ 10 kg de panneaux tout en haut**, le
 
 | Sous-tâche | Difficulté | Qui |
 |---|---|---|
-| Crête et plateaux dans Testa (GZ 3D) | Moyenne | Équipe logicielle |
+| Crête et plateaux dans Testa (GZ 3D) | Moyenne | Équipe logicielle - **fait (3/12/2026)** |
 | Crête mousse stratifiée | Moyenne | Fab-lab + formation |
 | Plateaux minces résistants aux chocs | Élevée | Partenaire recommandé |
 | Essais sur maquette modulaire | Faible à moyenne | Équipe, piscine |
@@ -148,10 +202,10 @@ Le calcul 2D montre qu'au-delà d'**environ 10 kg de panneaux tout en haut**, le
 |---|---|---|
 | Plateaux minces arrachés par une déferlante | Élevée | Dimensionner aux chocs ; cas « un plateau retiré » de la matrice J1b |
 | Fardage de la crête | Moyenne | La garder la plus basse possible, la couvrir de cellules |
-| Prise d'eau lente de la mousse si la peau est abîmée | Élevée | Cellules fermées, peau renforcée, essais à 10 % puis 25 % d'eau |
+| Prise d'eau lente de la mousse si la peau est abîmée | Élevée | Cellules fermées, peau renforcée, **crête en 8 tronçons étanches** (Testa), essais à 10 % puis 25 % d'eau |
 | Position stable à 90° si les plateaux sont trop larges ou trop flottants | Critique | À vérifier sur la courbe GZ ; même pleins, ils déplacent de l'eau |
 | Panneaux trop lourds en haut | Critique | Panneaux souples, masse pesée avant collage |
-| Écart entre calcul 2D et réalité 3D | Critique | Testa 3D, maquette, puis chavirage grandeur nature |
+| Écart entre calcul et réalité | Critique | Testa 3D (fait), contrôle FreeCAD (partiel), maquette, puis chavirage grandeur nature |
 
 ## Autres pistes du rapport
 
@@ -175,5 +229,7 @@ Le calcul 2D montre qu'au-delà d'**environ 10 kg de panneaux tout en haut**, le
 - [EurekAlert/UNSW, croissance des *Lepas*](https://www.eurekalert.org/news-releases/793489)
 - [ISO 12217-2:2022 (extrait)](https://cdn.standards.iteh.ai/samples/79073/29b26dc98fec442d9d9681758fc1b707/ISO-12217-2-2022.pdf), définition de l'angle de stabilité nulle
 - Rapport d'étude interne et calculs de stabilité 2D (non publiés ici)
+- [Testa, étude de comparaison des concepts](https://github.com/epi-tortue/Testa/blob/main/docs/README.md) (3/12/2026), calcul 3D
+- [free-cad-sim](https://github.com/epi-tortue/free-cad-sim) : contrôle Ship Workbench et coque de la maquette (4/12/2026)
 
 Niveau de lecture de chaque source : [Sources & références](../synthese/sources.md).

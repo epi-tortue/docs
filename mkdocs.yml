@@ -69,6 +69,10 @@ extra_javascript:
 
 nav:
   - Accueil: index.md
+  - Vue globale:
+    - Epi'Tortue en 10 minutes: global/index.md
+    - Outils de calcul (Testa): global/outils-calcul.md
+    - Glossaire: global/glossaire.md
   - Résumé du projet:
     - Vue d'ensemble: resume/index.md
     - Le défi Microtransat: resume/defi.md

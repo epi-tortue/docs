@@ -72,7 +72,7 @@ l'azimut est esclave du **cap**, imposé par la route et non par le soleil.
     pas de windage parasite à 1,5 nd, pas de prise aux déferlantes ni aux filets,
     et aucun perçage du stratifié ([S9](../solutions/s9-etancheite.md)).
 
-    La [carène S1b](../solutions/s1b-crete.md), si elle était choisie, **rouvrirait ce point** : crête de ~20 cm, ombre portée et cellules hors du plan du pont, à simuler.
+    La [carène S1b](../solutions/s1b-crete.md), si elle était choisie, **rouvrirait ce point** : crête d'environ 22 × 23 cm, ombre portée et cellules hors du plan du pont. Testa estime la perte d'ombrage à 16 % pour C1, avec un modèle simple (ciel uniforme, coupe au maître-bau), à confirmer.
 
     Justification complète : [Annexe - Simulation solaire](simulation-solaire.md).
 
@@ -111,17 +111,29 @@ l'azimut est esclave du **cap**, imposé par la route et non par le soleil.
 
 | Critère | [S1](../solutions/s1-coque.md) ailes inondables | [S1 durcie C3/C4](../solutions/s1-coque.md#variantes-durcies-c3-c4) | [S1b](../solutions/s1b-crete.md) tortue à crête |
 |---|---|---|---|
-| Redressement intact | Oui si inondation complète | À démontrer | Oui (**estimation 2D**) |
+| Redressement intact | Oui si inondation complète | À démontrer | Oui (**calcul 3D Testa**, 3/12/2026) |
+| Verdict Testa à 0,90 m (3/12/2026) | **NO-GO** | **NO-GO** | **GO**, tous cas dégradés tenus (C1 : 213,7 points) |
 | Trous bouchés | **Reste à l'envers** | Risque réduit, pas supprimé | Sans objet |
-| Défaillance silencieuse | Oui | Moins probable | Prise d'eau lente de la mousse |
+| Défaillance silencieuse | Oui | Moins probable | Prise d'eau lente de la mousse, limitée par **8 tronçons étanches** |
 | Accrochage | Quasi nul | Quasi nul | Quasi nul, bords de plateaux à soigner |
-| Surface solaire | ~1,15 m² | Voisine de S1 | Visée équivalente, ombre de crête à chiffrer |
-| Fardage | Faible | Faible | **Crête de ~20 cm** |
+| Surface solaire | ~1,15 m² | Voisine de S1 | 1,68 m² projetés (C1), ombre de crête **estimée à 16 %** |
+| Fardage | Faible | Faible | **Crête d'environ 22 × 23 cm** |
 | Fabrication | Caissons complexes | Encore plus complexe | Plus simple |
-| Maturité | Maquette (aXatlantic) | Papier (C3), brevet voisin (C4) | Calcul 2D, jamais navigué |
+| Maturité | Maquette (aXatlantic) | Papier (C3), brevet voisin (C4) | Calcul 3D, contrôle FreeCAD partiel, jamais navigué |
 
 !!! tip "Recommandation"
-    **Trancher par la maquette 1:3 modulaire ([J1b](jalons.md)), sans figer avant.** Aucune commande de moules tant que la matrice de défaillances n'est pas passée. Critère : redressement à **100 % dans chaque cas de défaillance unique**.
+    **Trancher par la maquette 1:3 ([J1b](jalons.md)), sans figer avant.** Aucune commande de moules tant que la matrice de défaillances n'est pas passée. Critère : redressement à **100 % dans chaque cas de défaillance unique**.
+
+!!! warning "Proposition à valider par l'équipe (4/12/2026)"
+    Le calcul ([étude Testa du 3/12/2026](https://github.com/epi-tortue/Testa/blob/main/docs/README.md)) désigne **S1b, concept C1**, comme solution de coque. C1-bas est une alternative de même valeur : leur écart de 2,5 % vient du modèle de vent, qui n'est pas calé.
+
+    Ordre convenu :
+
+    1. recalculer dans Testa la coque retouchée dans FreeCAD ;
+    2. si les calculs concordent, imprimer la maquette 1:3 avec des crêtes de 16, 22 et 28 cm ;
+    3. essayer la maquette en piscine.
+
+    Si la maquette confirme les prédictions, S1b devient la solution de coque et S1 passe en alternative.
 
 ---
 
@@ -156,7 +168,7 @@ l'azimut est esclave du **cap**, imposé par la route et non par le soleil.
 | Fabrication | Simple | Moules complexes |
 
 !!! tip "Recommandation initiale - rouverte"
-    Cette décision écarte la quille lestée, mais **le choix entre S1, S1 durcie et S1b est rouvert** (voir [ci-dessus](#carene-s1-ailes-inondables-s1-durcie-c3c4-ou-s1b-tortue-a-crete)).
+    Cette décision écarte la quille lestée, mais **le choix entre S1, S1 durcie et S1b est rouvert** (voir [ci-dessus](#carene-s1-ailes-inondables-s1-durcie-c3c4-ou-s1b-tortue-a-crete)). Le calcul Testa du 3/12/2026 donne S1 NO-GO à 0,90 m de largeur hors-tout.
 
     **Ailes inondables** ([S1](../solutions/s1-coque.md)). Réversible jusqu'au jalon [J1b](jalons.md) : si l'essai de chavirage grandeur nature échoue, retour à la quille lestée avec perte de surface solaire assumée.
 
